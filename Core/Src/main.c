@@ -279,7 +279,10 @@ static void MX_GPIO_Init(void)
   __HAL_RCC_GPIOB_CLK_ENABLE();
 
   /*Configure GPIO pin Output Level */
-  HAL_GPIO_WritePin(GPIOA, LORA_RST_Pin|NMOS2_Pin|NMOS1_Pin|RADIO_nRST_Pin, GPIO_PIN_RESET);
+  HAL_GPIO_WritePin(LORA_RST_GPIO_Port, LORA_RST_Pin, GPIO_PIN_SET);
+
+  /*Configure GPIO pin Output Level */
+  HAL_GPIO_WritePin(GPIOA, NMOS2_Pin|NMOS1_Pin|RADIO_nRST_Pin, GPIO_PIN_RESET);
 
   /*Configure GPIO pin Output Level */
   HAL_GPIO_WritePin(GPIOB, ETH_nRST_Pin|RADIO_nCS_Pin, GPIO_PIN_RESET);
