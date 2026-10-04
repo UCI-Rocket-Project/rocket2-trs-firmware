@@ -13,6 +13,7 @@ extern PCD_HandleTypeDef hpcd_USB_FS;
 void cpp_main(void) {
     // Your C++ code here
     // ...
+    // TODO: Note physcially the board has NRST setup wrong it needs a pull up lol (in order to work with depowered stlink)
 
     uint16_t n = 0;
 
